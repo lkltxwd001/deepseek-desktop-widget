@@ -1,0 +1,17 @@
+{
+  "name": "deepseek-desktop-widget",
+  "version": "1.0.0",
+  "description": "A desktop widget powered by DeepSeek",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron . --no-sandbox",
+    "dev": "concurrently \"npm run start\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "concurrently": "^8.2.0"
+  }
+}
